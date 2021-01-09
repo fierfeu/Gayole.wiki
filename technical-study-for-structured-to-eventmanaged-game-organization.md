@@ -2,6 +2,10 @@
 
 ## Tests list for gameManager : 
 
-|              test name                    |                  status for event management         |
-|:------------------------------------------|-----------------------------------------------------:|
+| test name  |   status for event management   | New test(s) |
+|:-------------|:-------------:|:------------:|
+
 ## Testslist for QOG : 
+
+| test name  |   status for event management   | New test(s) |
+|:-------------|:-------------:|:------------:|
