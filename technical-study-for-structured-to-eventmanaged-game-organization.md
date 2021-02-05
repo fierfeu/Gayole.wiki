@@ -8,7 +8,7 @@ Tests are in 'test/UnitTests/mjs/game_test.mjs' [file](https://github.com/fierfe
 
 | test name  |   status for event management   | New test(s) |
 |:-------------|:-------------|:------------:|
-|[Game] game creation tests<ul><li>is possible to instanciate one and only one game manager<li>is possible to instanciate one game manager in a window context<li>is possible to create a new game instance |<br><ul><li>No change <li>No change <li>To be check ||
+|[Game] game creation tests<ul><li>is possible to instanciate one and only one game manager<li>is possible to instanciate one game manager in a window context<li>is possible to create a new game instance |<br><ul><li>No change <br><li>No change <br><li>To change |<br><br><br> use event handler to manage game creation tests and remove old functional usage|
 |[Game] game Manager manage external ressources loading<ul><li>manage xhr loading with promise| <br><ul><li>No change||
 
 Tests are in 'test\UnitTests\mjs\eventManager_test.mjs' [file](https://github.com/fierfeu/Gayole/blob/master/test\UnitTests\mjs\eventManager_test.mjs)
