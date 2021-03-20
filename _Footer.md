@@ -1,0 +1,1 @@
+![read Vae Victis magazine](https://www.vaevictismag.fr/img/vaevictis-mag-logo-1445958045.jpg)
