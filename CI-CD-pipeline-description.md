@@ -50,6 +50,8 @@ this step use a codebuild project assiociated with the file [pre-staging-termina
 
 we're using eb cli to terminate the cloned environment created during the first step.
 
+un tips important sur le fichier de configuration afin d'éviter lors de la commande eb init to have request for keyboard instruction the -- platform option is used to invalidate any needs of keyboard interaction.
+
 ## deploy phase
 
 we're using code deploy to the production elasticbean instance to deploy BuildArtifact in Gayole-env plateforme wich is assiociated to Gayole project.
