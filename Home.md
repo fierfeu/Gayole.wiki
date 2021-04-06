@@ -7,3 +7,5 @@ english rules was publish in gameboard geek by the author of the game : [P R](ht
 I baught the magazine an use rules to test my knowledge in programming and CI/CD and more recently in aws architecture.
 
 As soon as  ifinished a training on android App I'll try to fork this code ans create an android App aswell.
+
+1. You'll be able to see JSDOC files for more information on files in repo : 
