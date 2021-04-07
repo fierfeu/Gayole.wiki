@@ -7,7 +7,7 @@
 
  * This file contains global function you can use like this :
 
->  `let data = await browser.executeScript(`const data = begindrag(arguments[0]);return data;`,unit2move); `
+>  `let data = await browser.executeScript("const data = begindrag(arguments[0]);return data;",unit2move); `
 
  * where origine is a valid HTMLElement
 
