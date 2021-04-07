@@ -65,3 +65,6 @@ simulate drag operation on a valid droppable zone
 | --- | --- | --- |
 | el | <code>HTMLElement</code> | a valid draggable HTMLElement |
 | zone | <code>HTMLElement</code> | a valid drop zone HTMLElement |
+
+
+### Made with [jsdoc2md](https://github.com/jsdoc2md/jsdoc-to-markdown)
