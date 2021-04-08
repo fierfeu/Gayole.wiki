@@ -11,3 +11,4 @@ As soon as  ifinished a training on android App I'll try to fork this code ans c
 1. you can access to gayole [Class diagram](https://github.com/fierfeu/Gayole/wiki/Gayole-Class-Diagram)
 2. You'll be able to see JSDOC description for drag and drop simulation tool : [here](https://github.com/fierfeu/Gayole/wiki/simulate-drag-and-drop-for-End-to-End-purpose)
 3. CI/CD pipeline description on aws is [here](https://github.com/fierfeu/Gayole/wiki/CI-CD-pipeline-description)
+4. events description is available in a [event storming result](https://github.com/fierfeu/Gayole/wiki/Event-management-for-Gayole)
