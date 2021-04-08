@@ -1,0 +1,1 @@
+Add here the picture of event storming workshop
