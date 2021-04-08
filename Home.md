@@ -8,4 +8,5 @@ I baught the magazine an use rules to test my knowledge in programming and CI/CD
 
 As soon as  ifinished a training on android App I'll try to fork this code ans create an android App aswell.
 
-1. You'll be able to see JSDOC description for drag and drop simulation tool : [here](https://github.com/fierfeu/Gayole/wiki/simulate-drag-and-drop-for-End-to-End-purpose)
+1. you can access to gayole [Class diagram](https://github.com/fierfeu/Gayole/wiki/Gayole-Class-Diagram)
+2. You'll be able to see JSDOC description for drag and drop simulation tool : [here](https://github.com/fierfeu/Gayole/wiki/simulate-drag-and-drop-for-End-to-End-purpose)
