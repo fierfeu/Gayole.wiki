@@ -1,1 +1,2 @@
-Add here the picture of event storming workshop
+# Event storming result : 
+![](https://github.com/fierfeu/Gayole/blob/master/Documentation/eventStorming.jpg)
